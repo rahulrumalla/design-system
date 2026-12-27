@@ -1,0 +1,29 @@
+# Rahul Rumalla
+
+Personal brand for side projects: tools, sites, CLIs, decks and PDFs. Source: rahulrumalla.com (`Github/website`).
+
+## Voice
+Plain, first person, calm and concrete. "Building systems people can truly own." Sentence case. No hype, no emoji.
+
+## Look
+Off-white (`bg`), near-black text (`ink`), one marigold (`accent`). Bricolage Grotesque for headings, Inter for reading. Lots of space. One accent per view.
+
+- `accent` is for fills, rules and highlights, never for text on a light ground. Links use `accent-text` (ochre). In light theme, emphasize a heading word with a marigold highlight behind `ink`.
+- Text on a marigold fill is `on-accent`.
+- Warnings use `warning` with an icon or the word, never marigold.
+- Signature move: a 3px `accent` underline on the current or hovered nav item.
+- Optional page texture: 1px `accent` dots on a 60px grid, very faint. Web hero and covers only.
+
+## By medium
+- **Web and apps:** all tokens, light and dark.
+- **CLI:** headings and highlights in accent (truecolor `38;2;255;204;51` on dark terminals, plain bold on light ones), secondary text dim, everything else the terminal default. Respect `NO_COLOR`. Never rely on color alone.
+- **Slides:** light theme, one idea per slide, `title` scaled up, a short marigold rule under the title.
+- **PDF and print:** light theme, white or `bg` page, `body` at 11–12pt, links in `accent-text`.
+
+## Changing it
+Tokens are the single source of truth. Change a value there first, never hard-code a hex in a project. Add a component only after two projects need it.
+
+## Product interfaces
+- **States:** hover uses `accent-hover` or `hover`; pressed uses `accent-pressed`; selected uses `selected`; focus is a 2px `accent-text` outline, offset 2px; disabled is 45% opacity and not clickable.
+- **Density:** `control-md` by default, `control-sm` in toolbars and data views. Buttons, labels and tables use Inter, never the heading font.
+- **Status:** `success`, `warning`, `danger`, always with an icon or a word.
