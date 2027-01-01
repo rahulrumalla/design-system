@@ -14,6 +14,14 @@ Off-white (`bg`), near-black text (`ink`), one marigold (`accent`). Bricolage Gr
 - Signature move: a 3px `accent` underline on the current or hovered nav item.
 - Optional page texture: 1px `accent` dots on a 60px grid, very faint. Web hero and covers only.
 
+## Icons and drawings
+Two families. Do not mix their rules.
+
+- **Icons** sit with text: one path on a 24px grid, no fill, the colour of the text. 16px inline, 20px in buttons.
+- **Drawings** are pictures of things: lines in `on-accent`, fills in `accent` and white, the same in both themes. On a dark ground add a 1px light rim (`#ececea`) so the outer line stays visible.
+- **Line weight** is set in screen pixels, never scaled with the art (`vector-effect: non-scaling-stroke`): `line-s` under 48px, `line-m` up to 100px, `line-l` above.
+- Round caps and joins everywhere.
+
 ## By medium
 - **Web and apps:** all tokens, light and dark.
 - **CLI:** headings and highlights in accent (truecolor `38;2;255;204;51` on dark terminals, plain bold on light ones), secondary text dim, everything else the terminal default. Respect `NO_COLOR`. Never rely on color alone.
