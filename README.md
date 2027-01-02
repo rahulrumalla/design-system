@@ -21,6 +21,7 @@ Two families. Do not mix their rules.
 - **Drawings** are pictures of things: lines in `on-accent`, fills in `accent` and white, the same in both themes. On a dark ground add a 1px light rim (`#ececea`) so the outer line stays visible.
 - **Line weight** is set in screen pixels, never scaled with the art (`vector-effect: non-scaling-stroke`): `line-s` under 48px, `line-m` up to 100px, `line-l` above.
 - Round caps and joins everywhere.
+- The shared icon set is in `icons/`. Use it before drawing a new one.
 
 ## Light and dark
 - **Start with the device.** Use its setting until the visitor picks one.
