@@ -37,7 +37,7 @@ Two families. Do not mix their rules.
 In an npm project, install a released version from GitHub. It isn't published to a registry.
 
 ```sh
-npm install github:rahulrumalla/design-system#v1.0.0
+npm install github:rahulrumalla/design-system#v2.0.0
 ```
 
 ```css
