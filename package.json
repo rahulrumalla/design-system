@@ -1,6 +1,6 @@
 {
   "name": "@rahulrumalla/design-system",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "description": "Colors, type, spacing and theme files for Rahul's projects.",
   "files": ["tokens.json", "tokens.css", "fonts.css", "follow-device.css"],
