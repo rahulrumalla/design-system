@@ -22,6 +22,16 @@ Two families. Do not mix their rules.
 - **Line weight** is set in screen pixels, never scaled with the art (`vector-effect: non-scaling-stroke`): `line-s` under 48px, `line-m` up to 100px, `line-l` above.
 - Round caps and joins everywhere.
 
+## Light and dark
+- **Start with the device.** Use its setting until the visitor picks one.
+- **A pick wins and is remembered.** Set class `light` or `dark` on `<html>`, and set it before the page paints so the other theme never flashes.
+- **Drawings keep their colours** in both themes (see Icons and drawings).
+
+## Using it
+- `tokens.css`: all values. Dark applies when `<html>` has class `dark`. Use it for sites with a theme switch.
+- `follow-device.css`: add it when no script sets the theme, so the page follows the device.
+- `fonts.css`: loads the fonts from Google. Skip it if the project loads them itself.
+
 ## By medium
 - **Web and apps:** all tokens, light and dark.
 - **CLI:** headings and highlights in accent (truecolor `38;2;255;204;51` on dark terminals, plain bold on light ones), secondary text dim, everything else the terminal default. Respect `NO_COLOR`. Never rely on color alone.

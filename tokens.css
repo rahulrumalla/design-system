@@ -1,6 +1,7 @@
 /* Rahul Rumalla design system — generated from tokens.json */
-@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600&family=Inter:wght@400;600&display=swap');
+/* Light, and dark when <html> has class "dark". Fonts: fonts.css. Follow the device: follow-device.css. */
 :root {
+  color-scheme: light;
   --bg: #f8f8f5;
   --surface: #ffffff;
   --ink: #1d1d1b;
@@ -38,27 +39,8 @@
   --font-sans: Inter, -apple-system, "Segoe UI", sans-serif;
   --font-mono: "SF Mono", Monaco, "Cascadia Code", Consolas, monospace;
 }
-@media (prefers-color-scheme: dark) {
-:root:not(.light) {
-  --bg: #141412;
-  --surface: #20201d;
-  --ink: #ececea;
-  --muted: #a3a39c;
-  --line: #3a3a35;
-  --accent: #ffcc33;
-  --accent-text: #ffcc33;
-  --on-accent: #1d1d1b;
-  --warning: #ff8a5c;
-  --accent-hover: #ffd75c;
-  --accent-pressed: #e6b51f;
-  --hover: #2a2a26;
-  --selected: #3d3514;
-  --control-border: #77776f;
-  --success: #6fcf97;
-  --danger: #ff8089;
-}
-}
 :root.dark {
+  color-scheme: dark;
   --bg: #141412;
   --surface: #20201d;
   --ink: #ececea;
