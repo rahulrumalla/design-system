@@ -32,6 +32,19 @@ Two families. Do not mix their rules.
 - `follow-device.css`: add it when no script sets the theme, so the page follows the device.
 - `fonts.css`: loads the fonts from Google. Skip it if the project loads them itself.
 
+## Installing
+In an npm project, install a released version from GitHub. It isn't published to a registry.
+
+```sh
+npm install github:rahulrumalla/design-system#v1.0.0
+```
+
+```css
+@import "@rahulrumalla/design-system/tokens.css";
+```
+
+To release, raise `version` in `package.json`, merge, then tag that commit `v` plus the version. npm 12 and newer installs from GitHub only with `--allow-git=root`.
+
 ## By medium
 - **Web and apps:** all tokens, light and dark.
 - **CLI:** headings and highlights in accent (truecolor `38;2;255;204;51` on dark terminals, plain bold on light ones), secondary text dim, everything else the terminal default. Respect `NO_COLOR`. Never rely on color alone.
