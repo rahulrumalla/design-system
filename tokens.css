@@ -35,7 +35,9 @@
   --radius-lg: 20px;
   --shadow-sm: 0 1px 3px 0 rgba(0,0,0,0.1);
   --shadow-lg: 0 10px 15px -3px rgba(0,0,0,0.1);
-  --font-display: "Bricolage Grotesque", Inter, system-ui, sans-serif;
+  --motion-time: 200ms;
+  --motion-ease: cubic-bezier(.23,1,.32,1);
+  --font-display: "Bricolage Grotesque", "Bricolage Grotesque Variable", Inter, system-ui, sans-serif;
   --font-sans: Inter, -apple-system, "Segoe UI", sans-serif;
   --font-mono: "SF Mono", Monaco, "Cascadia Code", Consolas, monospace;
 }

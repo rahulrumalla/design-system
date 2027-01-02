@@ -37,7 +37,7 @@ Two families. Do not mix their rules.
 In an npm project, install a released version from GitHub. It isn't published to a registry.
 
 ```sh
-npm install github:rahulrumalla/design-system#v2.0.0
+npm install github:rahulrumalla/design-system#v2.1.0
 ```
 
 ```css
@@ -58,4 +58,5 @@ Tokens are the single source of truth. Change a value there first, never hard-co
 ## Product interfaces
 - **States:** hover uses `accent-hover` or `hover`; pressed uses `accent-pressed`; selected uses `selected`; focus is a 2px `accent-text` outline, offset 2px; disabled is 45% opacity and not clickable.
 - **Density:** `control-md` by default, `control-sm` in toolbars and data views. Buttons, labels and tables use Inter, never the heading font.
+- **Motion:** `motion-time` with `motion-ease`, for movement only. Colours change at once, so a theme switch never fades through unreadable text. With `prefers-reduced-motion`, nothing moves.
 - **Status:** `success`, `warning`, `danger`, always with an icon or a word.

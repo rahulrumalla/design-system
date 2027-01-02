@@ -1,1 +1,1 @@
-A button or link styled as an action. Primary is a marigold fill with `on-accent` text; secondary is an `accent-text` outline. One primary per view.
+A button or link styled as an action. Primary is a marigold fill with `on-accent` text; secondary is an `accent-text` outline; quiet is `muted` text with no outline, for the least important action. One primary per view.
